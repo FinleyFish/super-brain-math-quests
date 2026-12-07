@@ -12251,3 +12251,69 @@ Toan had 209 vintage stamps. He bought 80 more at a fair, but then gave 26 to ea
 Answer: 159
 
 ---
+### 🌟 Bonus Stretch Set: Emelia's Year 6 Gauntlet (2026-12-07)
+
+**The Vibe:** Year 6 stretch — for a Super-Brain that's ready for more!
+**The Plot:** Five trials across number sense, fractions, ratio, percent and space. Logic is the sword, calculation is the shield!
+
+#### 🧮 Trial 1: The Order of Operations Gauntlet
+
+**Problem**:
+Evaluate: 4 + 6 x (9 - 2) / 7
+
+**Solution:**
+1. Brackets first: 9 - 2 = 7.
+2. Multiply and divide left to right: 6 x 7 = 42, then 42 / 7 = 6.
+3. Add last: 4 + 6 = 10.
+
+Answer: 10
+
+#### 🖨️ Trial 2: The 3D Printing Fraction
+
+**Problem**:
+Emelia's 3D printer finishes 2/3 of a giant model in the morning and 1/4 of the whole model in the afternoon. What fraction of the model is left to print?
+
+**Solution:**
+1. Twelfths as the common denominator: 2/3 = 8/12 and 1/4 = 3/12.
+2. Finished so far: 8/12 + 3/12 = 11/12.
+3. Left to print: 12/12 - 11/12 = 1/12.
+
+Answer: 1/12
+
+#### ⚽ Trial 3: The Soccer Ratio Riddle
+
+**Problem**:
+A kids' soccer team plays 24 games this season, with wins : draws : losses in the ratio 3 : 2 : 1. How many games do they win?
+
+**Solution:**
+1. Ratio parts total: 3 + 2 + 1 = 6.
+2. Each part is worth: 24 / 6 = 4 games.
+3. Wins: 3 x 4 = 12.
+
+Answer: 12 games
+
+#### 💸 Trial 4: The Discount Trap
+
+**Problem**:
+A shop advertises "25% off, then an EXTRA 10% off at checkout!" Priya says that's the same as 35% off. Is she right? Use a $100 item to show your working.
+
+**Solution:**
+1. $100 with 25% off becomes $75.
+2. 10% off $75 is $7.50, so the final price is $67.50.
+3. That's $32.50 off the original $100 — a 32.5% discount, not 35%. The second cut applies to the smaller sale price, so percentages don't simply add.
+
+Answer: No — it's really 32.5% off
+
+#### 📦 Trial 5: The Cube Packing Puzzle
+
+**Problem**:
+A sealed cube-shaped box has sides of 6 cm. What is the largest number of 2 cm cubes that fit inside it perfectly?
+
+**Solution:**
+1. Each 6 cm edge fits exactly 6 / 2 = 3 cubes.
+2. The box therefore holds 3 x 3 x 3 = 27 cubes.
+3. Volume check: box = 6^3 = 216 cm^3; small cube = 2^3 = 8 cm^3; 216 / 8 = 27. It matches!
+
+Answer: 27 cubes
+
+---
