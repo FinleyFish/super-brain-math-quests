@@ -12317,3 +12317,65 @@ A sealed cube-shaped box has sides of 6 cm. What is the largest number of 2 cm c
 Answer: 27 cubes
 
 ---
+### 🎮 The Super-Brain League Trials: Noah's Year 3 Quest (2026-12-09)
+
+**The Vibe:** Pokémon Adventure / Gym Leader Trials
+**The Plot:** A new Trainer arrives at the Super-Brain League! Five trials stand between him and the Champion's Badge. Logic is the sword, calculation is the shield!
+
+#### ⚡ Trial 1: The PokéDollar Purse
+
+**Problem**:
+Noah starts his journey with 347 PokéDollars. At the Pokémon Day Care he earns 258 more, then buys a bundle of Potions for 189. How many PokéDollars does Noah have left?
+
+**Solution:**
+1. Add the earnings: 347 + 258 = 605.
+2. Subtract the spending: 605 - 189 = 416.
+
+Answer: 416 PokéDollars
+
+#### 🔴 Trial 2: The Great Berry Split
+
+**Problem**:
+The Pokémon Centre hands out 48 Pecha Berries to be shared equally among 6 Pokémon. Then every Pokémon munches 2 berries for snacking. How many berries does each Pokémon have left?
+
+**Solution:**
+1. Share equally: 48 / 6 = 8 berries each.
+2. After snacking: 8 - 2 = 6.
+
+Answer: 6 berries each
+
+#### 🎂 Trial 3: Pikachu's Birthday Cake
+
+**Problem**:
+Pikachu's birthday cake is cut into 12 equal slices. Eevee eats 1/4 of the cake and Pikachu eats 1/3 of the cake. How many slices are left?
+
+**Solution:**
+1. Eevee's share: 1/4 of 12 = 3 slices.
+2. Pikachu's share: 1/3 of 12 = 4 slices.
+3. Left over: 12 - 3 - 4 = 5.
+
+Answer: 5 slices
+
+#### 🚂 Trial 4: The Pokémon Express
+
+**Problem**:
+The Pokémon Express leaves Vermilion City at 10:20 AM. The journey to Cerulean City takes 1 hour and 35 minutes. What time does the train arrive?
+
+**Solution:**
+1. Add the hour: 10:20 + 1 hour = 11:20.
+2. Add the minutes: 11:20 + 35 minutes = 11:55.
+
+Answer: 11:55 AM
+
+#### 🧩 Trial 5: Mew's Number Riddle
+
+**Problem**:
+Mew whispers a secret: think of a mystery number, multiply it by 5, then subtract 12 — and the result is 33. What is the mystery number?
+
+**Solution:**
+1. Work backwards — undo the subtraction: 33 + 12 = 45.
+2. Undo the multiplication: 45 / 5 = 9.
+
+Answer: 9
+
+---
